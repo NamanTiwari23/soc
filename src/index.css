@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* stylelint-disable-line at-rule-no-unknown */
+
+/* App look & feel */
+:root {
+  color-scheme: dark;
+}
+body {
+  @apply bg-slate-950 text-slate-100;
+}
